@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Professional Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="calculator">
+    <div class="display" id="displayScreen">
+      <div id="expression" class="expression"></div>
+      <div id="result" class="result">0</div>
+    </div>
+
+    <div class="buttons">
+      <button class="btn function" data-action="MC" aria-label="Memory Clear">MC</button>
+      <button class="btn function" data-action="MR" aria-label="Memory Recall">MR</button>
+      <button class="btn function" data-action="Mplus" aria-label="Memory Add">M+</button>
+      <button class="btn function" data-action="Mminus" aria-label="Memory Subtract">M-</button>
+      <button class="btn function" data-action="percent" aria-label="Percentage">%</button>
+
+      <button class="btn function" data-action="AC" aria-label="All Clear">AC</button>
+      <button class="btn function" data-action="C" aria-label="Clear">C</button>
+      <button class="btn operator" data-action="divide" aria-label="Divide">÷</button>
+      <button class="btn operator" data-action="multiply" aria-label="Multiply">×</button>
+
+      <button class="btn num" data-action="7">7</button>
+      <button class="btn num" data-action="8">8</button>
+      <button class="btn num" data-action="9">9</button>
+      <button class="btn operator" data-action="subtract" aria-label="Subtract">−</button>
+
+      <button class="btn num" data-action="4">4</button>
+      <button class="btn num" data-action="5">5</button>
+      <button class="btn num" data-action="6">6</button>
+      <button class="btn operator" data-action="add" aria-label="Add">+</button>
+
+      <button class="btn num" data-action="1">1</button>
+      <button class="btn num" data-action="2">2</button>
+      <button class="btn num" data-action="3">3</button>
+      <button class="btn equal" data-action="equals" aria-label="Equals">=</button>
+
+      <button class="btn zero num" data-action="0">0</button>
+      <button class="btn num" data-action=".">.</button>
+
+     
+      <button class="btn theme-toggle" id="themeToggle" aria-label="Toggle Theme">🌙</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
